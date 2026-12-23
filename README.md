@@ -1,10 +1,14 @@
 # Hi, I'm Rajya Lakshmi Kollipara 👋
 
+[![GitHub](https://img.shields.io/badge/GitHub-RajiKollipara-181717?logo=github)](https://github.com/RajiKollipara)
+[![Java CI](https://github.com/RajiKollipara/Smart-Library-Management-System/actions/workflows/java-ci.yml/badge.svg)](https://github.com/RajiKollipara/Smart-Library-Management-System/actions/workflows/java-ci.yml)
+[![Vehicle Python CI](https://github.com/RajiKollipara/Vehicle-Detection-and-Classification/actions/workflows/python-ci.yml/badge.svg)](https://github.com/RajiKollipara/Vehicle-Detection-and-Classification/actions/workflows/python-ci.yml)
+
 🎓 **2026 B.Tech graduate** in Electronics and Communication Engineering  
 💻 **Aspiring Software Developer** | Java • Python • JavaScript • React.js  
 📍 India
 
-I am a 2026 graduate with hands-on experience building Java applications, frontend projects, and a deep-learning-based vehicle classification project. I have a foundation in object-oriented programming, data structures and algorithms, DBMS, and SQL, and I am continuing to strengthen my software development skills through practical projects.
+I am a 2026 graduate with hands-on experience building Java applications, frontend projects, and a computer-vision-based vehicle classification project. I have a foundation in object-oriented programming, data structures and algorithms, DBMS, and SQL, and I am continuing to strengthen my software development skills through practical projects.
 
 ## 🛠️ Technical Skills
 
@@ -18,17 +22,17 @@ I am a 2026 graduate with hands-on experience building Java applications, fronte
 ## 🚀 Projects
 
 ### Real-Time Vehicle Detection & Classification System
-A Python-based computer-vision project for vehicle detection and classification in traffic-monitoring scenarios. The project explores deep-learning-based classification and geometric/attention features.
+A Python-based computer-vision project for vehicle detection and classification in traffic-monitoring scenarios. The project explores deep-learning-based detection and geometric/attention features.
 
-**Technologies:** Python, Deep Learning, Machine Learning, Attention Mechanisms  
+**Technologies:** Python, PyTorch, OpenCV, NumPy  
 [View project on GitHub](https://github.com/RajiKollipara/Vehicle-Detection-and-Classification)
 
 *Repository note: the checked-in default inference pipeline currently uses a heuristic classification fallback; the GAFormerNet model-based inference workflow is not yet complete.*
 
 ### Library Management System (Java)
-A Java application for managing library inventory and book issue/return operations, using object-oriented design, collections, and file handling.
+A Java application for managing library inventory and book issue/return operations, using object-oriented design, collections, validation, and CSV file handling.
 
-**Technologies:** Java, OOP, Exception Handling, File Handling, ArrayList  
+**Technologies:** Java, Swing, OOP, Collections, File I/O  
 [View project on GitHub](https://github.com/RajiKollipara/Smart-Library-Management-System)
 
 ### Airbnb Clone | React.js
