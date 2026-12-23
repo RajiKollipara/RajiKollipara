@@ -40,7 +40,7 @@ A deployed web application inspired by Airbnb.
 ## 📫 Connect with Me
 
 - **GitHub:** [@RajiKollipara](https://github.com/RajiKollipara)
-- **LinkedIn:** [Rajya Lakshmi Kollipara](https://www.linkedin.com/in/rajya-lakshmi-kollipara/)
+- **Email:** [rajyalakshmikollipara82@gmail.com](mailto:rajyalakshmikollipara82@gmail.com)
 
 ---
 
