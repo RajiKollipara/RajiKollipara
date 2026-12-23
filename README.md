@@ -1,44 +1,74 @@
-# Hi, I'm Rajya Lakshmi 👋
+# Hi, I'm Rajya Lakshmi Kollipara 👋
 
-🎓 B.Tech graduate in Electronics and Communication Engineering (2026)  
-💻 Aspiring Software Developer | Java • SQL • Problem Solving  
+🎓 **2026 B.Tech graduate** in Electronics and Communication Engineering  
+💻 **Aspiring Software Developer** | Java • Python • JavaScript • React.js  
 📍 India
 
-I'm an aspiring software developer building my foundations in Java, object-oriented programming, data structures, and SQL. I enjoy learning by building projects and improving them step by step.
+I am a 2026 graduate with hands-on experience building Java applications, frontend projects, and a deep-learning-based vehicle classification project. I have a foundation in object-oriented programming, data structures and algorithms, DBMS, and SQL, and I am continuing to strengthen my software development skills through practical projects.
+
+## 🛠️ Technical Skills
+
+- **Programming languages:** Java, C++, Python, JavaScript
+- **Web technologies:** HTML, CSS, React.js
+- **Core computer science:** Data Structures & Algorithms, Object-Oriented Programming, DBMS
+- **Databases:** SQL, relational database concepts
+- **Tools:** Git, GitHub, VS Code
+- **AI coding tools:** ChatGPT, GitHub Copilot, Cursor, Gemini
 
 ## 🚀 Projects
 
-### Smart Library Management System
-A Java-based library management application with features to add, search, and delete books, and manage book issue and return operations. Book records are stored locally using CSV files.
+### Real-Time Vehicle Detection & Classification System
+A Python-based computer-vision project for vehicle detection and classification in traffic-monitoring scenarios. The project explores deep-learning-based classification and geometric/attention features.
 
-[View repository](https://github.com/RajiKollipara/Smart-Library-Management-System)
+**Technologies:** Python, Deep Learning, Machine Learning, Attention Mechanisms  
+[View project on GitHub](https://github.com/RajiKollipara/Vehicle-Detection-and-Classification)
 
-### Vehicle Detection and Classification
-An academic project exploring vehicle detection and classification for autonomous-driving applications, combining computer vision and machine-learning concepts.
+*Repository note: the checked-in default inference pipeline currently uses a heuristic classification fallback; the GAFormerNet model-based inference workflow is not yet complete.*
 
-[View repository](https://github.com/RajiKollipara/Vehicle-Detection-and-Classification)
+### Library Management System (Java)
+A Java application for managing library inventory and book issue/return operations, using object-oriented design, collections, and file handling.
 
-### Airbnb Clone
-A deployed web application inspired by Airbnb.
+**Technologies:** Java, OOP, Exception Handling, File Handling, ArrayList  
+[View project on GitHub](https://github.com/RajiKollipara/Smart-Library-Management-System)
 
-[View live project](https://airbnb-clone-drab-phi.vercel.app/)
+### Airbnb Clone | React.js
+An Airbnb-inspired property-listing frontend built with reusable React components and interactive modal pop-ups, deployed on Vercel.
 
-## 🛠️ Skills I'm Developing
+**Technologies:** React.js, HTML5, CSS, JavaScript  
+[Live demo](https://airbnb-clone-drab-phi.vercel.app/)
 
-- **Programming:** Java
-- **Core concepts:** Object-Oriented Programming (OOP), Data Structures and Algorithms
-- **Database:** SQL
-- **Tools:** Git, GitHub
-- **Interests:** Software Engineering, Backend Development
+## 💼 Internship
 
-## 📚 Currently Learning
+**Software Engineer Intern – Java Training Program**  
+Blackbucks Education | Jan 2025 – May 2025
 
-- Strengthening Java and OOP fundamentals
-- Practising data structures and problem solving
-- Improving SQL and software development skills
+- Completed structured Java software-development training with practical assignments and project-based learning.
+- Practised core Java and object-oriented programming concepts through hands-on coding.
+- Strengthened problem-solving and debugging through practical exercises.
 
-## 📫 Connect with Me
+## 🎓 Education
 
+- **B.Tech, Electronics and Communication Engineering** — KKR & KSR Institute of Technology and Sciences, Guntur | CGPA: 8.31 (2023–2026)
+- **Diploma, ECE** — Bapatla Polytechnic College, Bapatla | 89.27% (2020–2023)
+- **SSC** — Viveka High School, Ponnur | 99.5% (2019–2020)
+
+## 📜 Certifications & Publication
+
+- ICACTEA-2026 International Conference Publication
+- Artificial Intelligence Fundamentals — IBM SkillsBuild (Feb 2025)
+- AWS Academy Graduate — Cloud Architecting (Oct 2023)
+- AWS Academy Graduate — Cloud Foundations (Oct 2023)
+- Google Cloud Computing Foundations
+
+## 🤝 Leadership & Activities
+
+- Hackathon Team Leader
+- Diploma Class Representative
+- Member, IETE Student Association
+
+## 📫 Connect
+
+- **LinkedIn:** [Rajya Lakshmi Kollipara](https://www.linkedin.com/in/rajya-lakshmi-kollipara-17804b376/)
 - **GitHub:** [@RajiKollipara](https://github.com/RajiKollipara)
 - **Email:** [rajyalakshmikollipara82@gmail.com](mailto:rajyalakshmikollipara82@gmail.com)
 
